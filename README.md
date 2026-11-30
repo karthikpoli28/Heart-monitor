@@ -19,4 +19,4 @@ a 10-minute chart, an AI explanation, and out-of-range alerts.
 ## Folders
 - `index.html`: the phone app (served by GitHub Pages)
 - `device/`: the ESP32 program
-- `cloud/`: database setup, alerts, and the AI function
+- `cloud/`: database setup, alerts, and the AI function.
